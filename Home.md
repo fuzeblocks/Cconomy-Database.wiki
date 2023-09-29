@@ -64,6 +64,6 @@ If you want to contribute to this project, feel free to fork the repository and 
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [MIT License](https://github.com/fuzeblocks/Cconomy-Database/blob/master/LICENSE).
 
 Elevate your server management experience with Cconomy-database. Download now and take control of your virtual economy! 🚀
